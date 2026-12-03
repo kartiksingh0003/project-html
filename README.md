@@ -2,7 +2,7 @@
 
 **Course:** Web Dev I — Lab Assignment 5 (Capstone Responsive Website Project)  
 **Theme:** Food Delivery App (Campus & Hostel Canteen Edition)  
-**Student Name:** [Your Name]  
+**Student Name:** Kartik Singh  
 **Program:** BCA 1st Year  
 
 ---
@@ -54,5 +54,5 @@
 2. Double-click `index.html` to open it in Chrome, Edge, or Firefox (or use **Live Server** in VS Code).
 
 ### GitHub & GitHub Pages
-- **Repository Name:** `capstone-[your-name]-lab5`
-- **Live Site Link:** `https://<your-github-username>.github.io/capstone-<your-name>-lab5/`
+- **Repository:** [kartiksingh0003/project-html](https://github.com/kartiksingh0003/project-html)
+- **Live Site Link:** `https://kartiksingh0003.github.io/project-html/`
