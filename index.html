@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBite - College &amp; Hostel Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-badge" aria-hidden="true">CB</span>
+        <span class="brand-name">CampusBite</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#canteens">Canteens</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#order">Order Form</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#canteens" class="btn btn-outline">Menu</a>
+        <a href="#order" class="btn btn-primary">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main-content">
+
+    <!-- Hero / Banner Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="hero-pill">Fast Delivery Across Campus &amp; Hostels</span>
+            <h1>Fresh Campus Food, Delivered to Your Hostel</h1>
+            <p class="hero-tagline">
+              Skip the canteen crowd between lectures. Order hot hostel thalis, crispy samosas,
+              momos, and masala chai straight to your hostel gate or library desk.
+            </p>
+            <div class="hero-cta">
+              <a href="#canteens" class="btn btn-primary">Explore Menu</a>
+              <a href="#offers" class="btn btn-outline">Student Deals</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap">
+            <img
+              src="images/hero-meal.jpg"
+              alt="Fresh Indian student thali with paneer curry, naan, rice, and masala chai on a wooden table"
+              class="hero-image"
+            >
+          </div>
+        </div>
+
+        <!-- Visual Quick Search Bar -->
+        <form class="hero-search-bar" action="#canteens" aria-label="Search hostel delivery food">
+          <div class="search-field">
+            <label for="hostel-location" class="sr-only">Enter your hostel block</label>
+            <input
+              type="text"
+              id="hostel-location"
+              name="location"
+              placeholder="Enter hostel block (e.g. Boys Hostel B, Library)"
+            >
+          </div>
+
+          <div class="search-field">
+            <label for="food-category" class="sr-only">Choose category</label>
+            <select id="food-category" name="category">
+              <option value="all">All Categories</option>
+              <option value="thali">Thali &amp; Tiffin</option>
+              <option value="snacks">Samosa &amp; Snacks</option>
+              <option value="momos">Momos &amp; Rolls</option>
+              <option value="chai">Chai &amp; Coffee</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Find Food</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 1: Browse by Category (CSS Grid) -->
+    <section id="categories" class="section">
+      <div class="container">
+        <h2 class="section-title">Browse by Category</h2>
+        <p class="section-subtitle">Quick student favorites available from campus kitchens.</p>
+
+        <div class="categories-grid">
+          <a href="#canteens" class="category-card">
+            <img src="images/cat-thali.svg" alt="Thali and Tiffin icon" width="46" height="46">
+            <span>Thali &amp; Tiffin</span>
+          </a>
+          <a href="#canteens" class="category-card">
+            <img src="images/cat-snacks.svg" alt="Samosa and Snacks icon" width="46" height="46">
+            <span>Snacks</span>
+          </a>
+          <a href="#canteens" class="category-card">
+            <img src="images/cat-momos.svg" alt="Momos icon" width="46" height="46">
+            <span>Momos</span>
+          </a>
+          <a href="#canteens" class="category-card">
+            <img src="images/cat-chai.svg" alt="Chai and Coffee icon" width="46" height="46">
+            <span>Chai &amp; Coffee</span>
+          </a>
+          <a href="#canteens" class="category-card">
+            <img src="images/cat-noodles.svg" alt="Maggi and Noodles icon" width="46" height="46">
+            <span>Maggi &amp; Bowls</span>
+          </a>
+          <a href="#canteens" class="category-card">
+            <img src="images/cat-dessert.svg" alt="Desserts icon" width="46" height="46">
+            <span>Desserts</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Campus Canteens + Visual Filters + Aside -->
+    <section id="canteens" class="section section-alt">
+      <div class="container">
+
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">Featured Campus Kitchens</h2>
+            <p class="section-subtitle-inline">Freshly cooked meals from trusted college canteens.</p>
+          </div>
+
+          <!-- Visual-only filter controls -->
+          <form class="filter-bar" aria-label="Filter campus kitchens">
+            <div class="filter-group">
+              <label for="filter-diet">Type:</label>
+              <select id="filter-diet" name="diet">
+                <option value="all">All</option>
+                <option value="veg">Pure Veg</option>
+                <option value="combos">Combos</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-budget">Budget:</label>
+              <select id="filter-budget" name="budget">
+                <option value="all">Any Price</option>
+                <option value="under-50">Under ₹50</option>
+                <option value="under-100">Under ₹100</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <input type="checkbox" id="filter-fast" name="fast_delivery">
+              <label for="filter-fast">Under 20 mins</label>
+            </div>
+          </form>
+        </div>
+
+        <div class="canteens-layout">
+          <div class="canteens-grid">
+
+            <!-- Canteen Card 1 -->
+            <article class="food-card">
+              <img
+                src="images/food-thali.jpg"
+                alt="Stainless steel Indian hostel thali with dal, rice, chapatis, sabzi, and salad"
+                class="food-thumb"
+              >
+              <div class="food-body">
+                <span class="food-tag">Hostel Tiffin</span>
+                <h3>Apna Hostel Mess &amp; Thali</h3>
+                <p>Daily home-style Dal Tadka, 4 Chapatis, Jeera Rice, Sabzi, and fresh salad.</p>
+                <ul class="food-meta">
+                  <li>Delivery: 15 - 20 mins</li>
+                  <li>Starting at: ₹70</li>
+                </ul>
+                <div class="food-footer">
+                  <span class="rating" aria-label="Rated 4.8 out of 5">&#9733; 4.8</span>
+                  <a href="#order" class="order-link">Order Thali &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Canteen Card 2 -->
+            <article class="food-card">
+              <img
+                src="images/food-snacks.jpg"
+                alt="Golden crispy samosas and spiced masala fries with green mint chutney"
+                class="food-thumb"
+              >
+              <div class="food-body">
+                <span class="food-tag">Evening Break</span>
+                <h3>Block-B Canteen &amp; Samosa Point</h3>
+                <p>Hot Punjabi Samosas, Peri-Peri Masala Fries, Bread Pakora, and Ginger Chai.</p>
+                <ul class="food-meta">
+                  <li>Delivery: 10 - 15 mins</li>
+                  <li>Starting at: ₹30</li>
+                </ul>
+                <div class="food-footer">
+                  <span class="rating" aria-label="Rated 4.7 out of 5">&#9733; 4.7</span>
+                  <a href="#order" class="order-link">Order Snacks &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Canteen Card 3 -->
+            <article class="food-card">
+              <img
+                src="images/food-momos.jpg"
+                alt="Plate of steamed and pan-tossed veg momos with red chutney and iced cold coffee"
+                class="food-thumb"
+              >
+              <div class="food-body">
+                <span class="food-tag">Cafe &amp; Combos</span>
+                <h3>North Gate Momos &amp; Cold Coffee</h3>
+                <p>Steamed &amp; Crispy Veg Momos with spicy chutney paired with thick Cold Coffee.</p>
+                <ul class="food-meta">
+                  <li>Delivery: 18 - 25 mins</li>
+                  <li>Starting at: ₹85</li>
+                </ul>
+                <div class="food-footer">
+                  <span class="rating" aria-label="Rated 4.6 out of 5">&#9733; 4.6</span>
+                  <a href="#order" class="order-link">Order Combo &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Semantic Aside: Student Delivery Info -->
+          <aside class="campus-aside" aria-label="Campus delivery highlights">
+            <h3>Late-Night Study Fuel</h3>
+            <p>
+              Preparing for semester exams? Our hostel gate delivery stays active until
+              <strong>11:30 PM</strong> every night.
+            </p>
+            <ul class="aside-list">
+              <li>Zero delivery fee inside campus</li>
+              <li>Monthly student tiffin passes</li>
+              <li>UPI &amp; Cash at hostel gate</li>
+            </ul>
+            <a href="#order" class="btn btn-primary btn-full">Book Monthly Tiffin</a>
+          </aside>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Student Promo Offers -->
+    <section id="offers" class="section">
+      <div class="container">
+        <h2 class="section-title">Student Promo Offers</h2>
+        <p class="section-subtitle">Pocket-friendly deals designed for college budgets.</p>
+
+        <div class="offers-grid">
+          <article class="offer-card">
+            <span class="offer-badge">FIRST30</span>
+            <div>
+              <h3>30% OFF First Order</h3>
+              <p>Valid on your first canteen or hostel tiffin order with your college ID.</p>
+            </div>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-badge">FREE99</span>
+            <div>
+              <h3>Free Delivery Above ₹99</h3>
+              <p>Split snacks with roommates and pay zero delivery charges anywhere on campus.</p>
+            </div>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-badge">EXAMCHAI</span>
+            <div>
+              <h3>Buy 1 Get 1 Masala Chai</h3>
+              <p>Special evening deal during mid-sem and end-sem exam weeks (5 PM - 9 PM).</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Student Testimonials -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">What Students Say</h2>
+        <p class="section-subtitle">Reviews from hostelers and day scholars using CampusBite.</p>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <img src="images/avatar-1.svg" alt="Avatar of Ananya Verma" width="58" height="58">
+            <p class="rating-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p class="testimonial-quote">
+              "Best lifesaver between back-to-back labs! My samosa and cold coffee reached Block-A in 12 minutes."
+            </p>
+            <strong>Ananya Verma &mdash; BCA 1st Year</strong>
+          </article>
+
+          <article class="testimonial-card">
+            <img src="images/avatar-2.svg" alt="Avatar of Rohit Kumar" width="58" height="58">
+            <p class="rating-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p class="testimonial-quote">
+              "The ₹70 hostel thali tastes just like home food and keeps my monthly mess budget under control."
+            </p>
+            <strong>Rohit Kumar &mdash; Hostel Block C</strong>
+          </article>
+
+          <article class="testimonial-card">
+            <img src="images/avatar-3.svg" alt="Avatar of Meera Nair" width="58" height="58">
+            <p class="rating-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p class="testimonial-quote">
+              "Super easy to group-order momos with friends while working on assignments in the library."
+            </p>
+            <strong>Meera Nair &mdash; B.Tech CSE</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Quick Order & Tiffin Inquiry Form -->
+    <section id="order" class="section">
+      <div class="container order-wrapper">
+        <div class="order-info">
+          <h2 class="section-title">Place a Quick Order or Tiffin Request</h2>
+          <p>
+            Want to schedule a daily hostel tiffin or order snacks for your study group?
+            Fill out the quick form below and our campus runner will confirm right away.
+          </p>
+          <ul class="order-points">
+            <li><strong>Campus Hours:</strong> 8:00 AM &ndash; 11:30 PM Daily</li>
+            <li><strong>Pickup Spot:</strong> Main Canteen, Ground Floor</li>
+            <li><strong>Helpdesk:</strong> help@campusbite.example</li>
+          </ul>
+        </div>
+
+        <form class="order-form" action="#" method="post">
+          <div class="form-group">
+            <label for="student-name">Student Name</label>
+            <input
+              type="text"
+              id="student-name"
+              name="student_name"
+              placeholder="Enter your full name"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="student-email">College Email or Phone</label>
+            <input
+              type="email"
+              id="student-email"
+              name="student_email"
+              placeholder="you@college.edu"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="drop-point">Delivery Location</label>
+            <select id="drop-point" name="drop_point" required>
+              <option value="">-- Select campus drop point --</option>
+              <option value="boys-hostel">Boys Hostel Gate (Block A / B / C)</option>
+              <option value="girls-hostel">Girls Hostel Gate</option>
+              <option value="central-library">Central Library Entrance</option>
+              <option value="academic-block">Academic Block B</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="order-items">Order Items / Message</label>
+            <textarea
+              id="order-items"
+              name="order_items"
+              rows="3"
+              placeholder="e.g. 2 Hostel Thalis + 2 Masala Chai"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Submit Order Request</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand brand-light">
+          <span class="brand-badge" aria-hidden="true">CB</span>
+          <span class="brand-name">CampusBite</span>
+        </a>
+        <p>Hot canteen snacks and home-style hostel tiffins delivered across campus.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#canteens">Campus Kitchens</a></li>
+          <li><a href="#offers">Student Offers</a></li>
+          <li><a href="#order">Quick Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="mailto:help@campusbite.example">help@campusbite.example</a></li>
+          <li><a href="#testimonials">Student Reviews</a></li>
+          <li><a href="#order">Monthly Tiffin Plan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Connect</h3>
+        <div class="social-icons">
+          <!-- GitHub SVG Icon -->
+          <a href="#order" aria-label="CampusBite on GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+          </a>
+          <!-- Instagram SVG Icon -->
+          <a href="#order" aria-label="CampusBite on Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <!-- YouTube SVG Icon -->
+          <a href="#order" aria-label="CampusBite on YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 CampusBite. Created by [Your Name] &mdash; BCA 1st Year Web Dev Lab 5.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+```
